@@ -1,7 +1,7 @@
 import React from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Home from './Views/Home'
-import MypageA from './Views/MypageA'
+import MypageA from './Views/MyPageA'
 import MyPageB from './Views/MyPageB'
 
 
