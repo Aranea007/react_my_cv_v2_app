@@ -10,8 +10,8 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<Home/>} />
-        <Route path='/MypageA' element={<MypageA/>} />
-        <Route path='/MypageB' element={<MyPageB/>} />
+        <Route path='/MyPageA' element={<MypageA/>} />
+        <Route path='/MyPageB' element={<MyPageB/>} />
       </Routes>
     </BrowserRouter>
   )
